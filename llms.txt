@@ -1,0 +1,18 @@
+# Enterprise-Software System Knowledge Base
+
+> Cross-domain research examining Enterprise Systems and Software Systems through the lens of System Theory. Topics include General Systems Theory, Cybernetics, System Dynamics, Complex Adaptive Systems, Use Cases, Actors, Sequence Diagrams, Layered Architecture, Vertical Slice Architecture, SOLID Principles, Design Patterns (GoF), Domain-Driven Design, Conway's Law, Team Topologies, and System Lifecycle methodologies (Describe, Build, Operate, Refactor).
+
+## Skills Index
+
+- [System Theory Foundations](.agents/skills/system-theory-foundations/SKILL.md): General Systems Theory (Bertalanffy), Cybernetics (Ashby, Beer VSM), System Dynamics (Meadows Leverage Points), Complex Adaptive Systems, Sociotechnical Theory.
+- [Lifecycle Describe](.agents/skills/lifecycle-describe/SKILL.md): Methodologies to describe a system before it exists — Requirements Engineering, Use Case, Sequence Diagram, C4 Model, DDD, Business Model Canvas, BPMN, Stakeholder Mapping.
+- [Lifecycle Build](.agents/skills/lifecycle-build/SKILL.md): Methodologies to build a system — Architecture Implementation, SOLID, GoF Patterns, TDD, CI/CD, Org Design, Process Design, Culture Building.
+- [Lifecycle Operate](.agents/skills/lifecycle-operate/SKILL.md): Methodologies to operate a system — Monitoring, SRE, Incident Management, KPI/OKR, Governance, Operations Management.
+- [Lifecycle Refactor](.agents/skills/lifecycle-refactor/SKILL.md): Methodologies to refactor a system from State A to State B — Refactoring Patterns, Strangler Fig, Change Management (Kotter), Tech Debt, Org Debt.
+- [Enterprise Architecture Patterns](.agents/skills/enterprise-arch-patterns/SKILL.md): TOGAF, Zachman, Organizational Structures (Functional, Matrix, Network), Spotify Model, SAFe.
+- [Software Architecture Patterns](.agents/skills/software-arch-patterns/SKILL.md): Layered, Vertical Slice, Microservices, Hexagonal, Event-Driven, Clean Architecture.
+- [Design Principles](.agents/skills/design-principles/SKILL.md): SOLID mapped to Enterprise, DRY, KISS, YAGNI, Separation of Concerns.
+- [Domain-Driven Design](.agents/skills/domain-driven-design/SKILL.md): Bounded Context, Aggregate, Ubiquitous Language, Context Map, Event Storming.
+- [Bridge Theories](.agents/skills/bridge-theories/SKILL.md): Conway's Law, Inverse Conway Maneuver, Team Topologies, Sociotechnical Architecture, Wardley Mapping.
+- [Isomorphism Map](.agents/skills/isomorphism-map/SKILL.md): Master cross-mapping table of 25+ concept pairs between Software and Enterprise Systems.
+- [System Genome](.agents/skills/system-genome/SKILL.md): Unified system properties, cross-domain pattern library, decision framework.
